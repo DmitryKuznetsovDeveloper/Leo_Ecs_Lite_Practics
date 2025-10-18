@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85099590b3d5be442bf401dce76fd714, type: 3}
+  m_Name: Vamppire
+  m_EditorClassIdentifier: 
+  _heroName: Vamppire
+  _icon: {fileID: 21300000, guid: 778d4d7ee50594cd79059847cefca69a, type: 3}
+  _health: 22
+  _attack: 6
+  _abilityConfigs:
+  - Type: 7
+  _audioSet: {fileID: 11400000, guid: d0bacbab2647e6945aeb2306b3efdcf7, type: 2}
+  _isEnemy: 1

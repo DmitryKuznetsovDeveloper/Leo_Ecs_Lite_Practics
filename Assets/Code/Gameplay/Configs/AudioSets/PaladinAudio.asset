@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ad6023cce7da234da5926deb05d2ea0, type: 3}
+  m_Name: PaladinAudio
+  m_EditorClassIdentifier: 
+  StartTurn:
+  - {fileID: 8300000, guid: a07129f97165b416ca5b98bf007d13ab, type: 3}
+  - {fileID: 8300000, guid: 37149f279272d4103a4bd4026c305fb9, type: 3}
+  - {fileID: 8300000, guid: 201df6a048cb448ccac478b26b990d93, type: 3}
+  - {fileID: 8300000, guid: d6bc3dfb7a20a49e6a8e0eda07246f8a, type: 3}
+  - {fileID: 8300000, guid: 11a383f73734c485b849b8833ccd79c6, type: 3}
+  - {fileID: 8300000, guid: 24ea30ee053054a85b364e3e8d898895, type: 3}
+  - {fileID: 8300000, guid: 5939d99aa7ba34992be48ead7acab59f, type: 3}
+  LowHealth:
+  - {fileID: 8300000, guid: def0bb40c1b6e487793c7e472e79964d, type: 3}
+  Ability:
+  - {fileID: 8300000, guid: 39a6ae64024a24d8b99fad8bc05e747e, type: 3}
+  - {fileID: 8300000, guid: 5a6f985f0b2cf4e3a9c76417ac4559d6, type: 3}
+  Death:
+  - {fileID: 8300000, guid: f39f9cf73887b47b79d98618433ecc22, type: 3}
